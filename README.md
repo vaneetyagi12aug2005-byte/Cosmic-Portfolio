@@ -13,6 +13,9 @@
 ## 🌐 Live Website
 
 [Visit My Portfolio](https://vaneetyagi12aug2005-byte.github.io/Cosmic-Portfolio/)
+## 🖥️ Portfolio Preview
+
+![Portfolio Preview](assets/portfolio-preview.png)
 
 ## 👩‍💻 About Me
 
